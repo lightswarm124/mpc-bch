@@ -1,0 +1,11 @@
+/target/
+/internal-tests/secure-transport/
+/internal-tests/encrypted-key-shares/
+/internal-tests/x402-bch-integration/
+/internal-tests/bch-edge-cases/
+/internal-tests/qss-multiparty/
+/internal-tests/multiprocess-mpc/
+/internal-tests/secure-transport/target/
+/internal-tests/encrypted-key-shares/target/
+/internal-tests/secure-transport/Cargo.lock
+/internal-tests/encrypted-key-shares/Cargo.lock
